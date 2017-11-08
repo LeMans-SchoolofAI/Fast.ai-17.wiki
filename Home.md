@@ -8,6 +8,7 @@
 * notebooks (keras 2) https://github.com/roebius/deeplearning_keras2
 
 #### Things to know when upgrading scripts from python2-keras1 to python3-keras2   
+* http://forums.fast.ai/t/keras-2-released/1956  
 ...
 
 #### Manage AWS p2.xlarge instances  
