@@ -13,3 +13,6 @@
 
 #### Manage AWS p2.xlarge instances  
 ...
+
+#### Deep Learning on win x nvidia gpu  
+* https://github.com/philferriere/dlwin
