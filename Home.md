@@ -8,6 +8,7 @@
 #### AWS    
 * AMI : Deep Learning AMI Ubuntu Linux - 2.4_Oct2017 (ami-dca37ea5)
 
-#### activate env + jupyter notebook use
+#### activate env + jupyter notebook use 
+* [work in progress]
 * https://aws.amazon.com/fr/blogs/ai/getting-started-with-the-aws-deep-learning-conda-and-base-amis/
 
