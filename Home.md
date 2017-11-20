@@ -12,8 +12,9 @@
 1. create IAM user + set administrator access
 2. run "aws configure"
 3. wget http://files.fast.ai/files/setup_t2.sh
-4. bash setup_t2.sh
->>> ami-f8fd5998 doesn't exist >>> update setup_t2.sh
+4. bash setup_t2.sh /!\ update AMI name /!\
+* configure jupyter server : http://docs.aws.amazon.com/fr_fr/mxnet/latest/dg/setup-jupyter-configure-server.html
+
 
 #### activate env + jupyter notebook use 
 * [work in progress]
