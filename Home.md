@@ -13,7 +13,7 @@
 2. run "aws configure"
 3. wget http://files.fast.ai/files/setup_t2.sh
 4. bash setup_t2.sh
->>> ami-f8fd5998 doesn't exist
+>>> ami-f8fd5998 doesn't exist >>> update setup_t2.sh
 
 #### activate env + jupyter notebook use 
 * [work in progress]
