@@ -8,6 +8,9 @@
 #### AWS    
 * AMI : Deep Learning AMI Ubuntu Linux - 2.4_Oct2017 (ami-dca37ea5)
 * AWS CLI user guide : http://docs.aws.amazon.com/fr_fr/cli/latest/userguide/cli-chap-welcome.html
+* configure AWS : 
+   1. create IAM user + set administrator access
+   2. run "aws configure"
 
 #### activate env + jupyter notebook use 
 * [work in progress]
