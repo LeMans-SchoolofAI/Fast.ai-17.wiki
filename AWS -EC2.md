@@ -35,6 +35,7 @@
 1. edit `jupyter_notebook_config.py`, the default location is in `~/.jupyter`
 1. set `c.NotebookApp.ip = '*'`, then save it
 1. generate jupyter notebook password, execute `jupyter notebook password`
+1. start it `jupyter notebook password` ou `jupyter notebook password --no-browser`
 
 ### Playing with your jupyter notebooks
 1. browse `http://DNS-public-(IPV4)-address:8888
@@ -46,4 +47,6 @@
 1. double check there is no Elastic IP Address still allocated ;)
 
 ### NEXT TIME
-1. start at «Running your instance»!
+1. start your instance
+1. start your jupyter notebook server
+1. ENJOY!
