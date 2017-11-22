@@ -22,6 +22,25 @@
    1. leave volume part as default (even you can modify parameters)
 1. launch your instance
 
+### Setting up your SSH private key file
+1. change permission of your private key file `sudo chmod 400 path/your-pem-file.pem`
+
 ### Running your instance
 1. if your instance is still running, skip, else select your instance, then action/state of the instance/start
-1. 
+1. catch the DNS public (IPV4) address
+1. access your instance through SSH connection `ssh -i path/your-pem-file.pem ubuntu@DNS-public-(IPV4)-address`
+
+### Final instance setting up
+1. generate the jupyter config file, execute `jupyter notebook --generate-config`
+1. edit `jupyter_notebook_config.py`, the default location is in `~/.jupyter`
+1. set `c.NotebookApp.ip = '*'`, then save it
+1. generate jupyter notebook password, execute `jupyter notebook password`
+
+### playing with your jupyter notebooks
+1. browse `http://DNS-public-(IPV4)-address:8888
+1. write your password
+1. ENJOY!
+
+### at the end
+1. do not forget to stop your instance in AWS EC2 Console
+1. double check there is no Elastic IP Address still allocated ;)
