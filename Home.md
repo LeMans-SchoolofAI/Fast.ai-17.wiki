@@ -8,3 +8,6 @@
 #### AWS    
 * AMI : Deep Learning AMI Ubuntu Linux - 2.4_Oct2017 (ami-dca37ea5)
 * [AWS EC2 Wiki Page](https://github.com/IALeMans/Fast.ai-17/wiki/AWS%C2%A0-EC2)
+
+#### command line and terminals
+* [BYOBU cheat sheet](https://gist.github.com/inhumantsar/bf86ff1961cccdf8be06)
