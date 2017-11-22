@@ -7,4 +7,6 @@
    * input_shape=(224,224,3) is for "tensorflow".
 
 * Specify the dim_ordering in your model like so: `model.add(MaxPooling2D(pool_size=(2, 2), data_format="channels_first")` [keras 2 syntax] or `model.add(MaxPooling2D(pool_size=(2, 2), dim_ordering="th"))` [keras 1 syntax]
-* set in `vgg16.py` file
+* + an other patch to test 
+`from keras import backend as K
+K.set_image_dim_ordering('th')`
