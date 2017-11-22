@@ -36,11 +36,14 @@
 1. set `c.NotebookApp.ip = '*'`, then save it
 1. generate jupyter notebook password, execute `jupyter notebook password`
 
-### playing with your jupyter notebooks
+### Playing with your jupyter notebooks
 1. browse `http://DNS-public-(IPV4)-address:8888
 1. write your password
 1. ENJOY!
 
-### at the end
+### At the end
 1. do not forget to stop your instance in AWS EC2 Console
 1. double check there is no Elastic IP Address still allocated ;)
+
+### NEXT TIME
+1. start at «Running your instance»!
